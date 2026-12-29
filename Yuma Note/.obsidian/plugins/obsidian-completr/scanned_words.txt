@@ -513,6 +513,9 @@ terngah
 tanaman
 terusik
 trend
+tebal
+terhirup
+terdeteksi
 Longman
 Literature
 LB
@@ -1423,6 +1426,7 @@ anyir
 asam
 apatis
 automasi
+akurat
 Deborah
 Do
 Disini
@@ -1691,6 +1695,7 @@ DAPAT
 Diambil
 Deret
 Diliat
+Dec
 Phillips
 Preparation
 Past
@@ -5613,6 +5618,7 @@ pesat
 paksa
 penyampaian
 peninggalan
+progamming
 noun
 notice
 no
@@ -6194,6 +6200,7 @@ rancang
 rakyat
 raw
 rentan
+riau
 such
 so
 sentence
@@ -6801,6 +6808,8 @@ saing
 setidaknya
 secepatnya
 segitu
+sepoi
+seblumnya
 by
 behind
 boat
@@ -7365,6 +7374,7 @@ bertahan
 bahan
 bernilai
 briefing
+berhembus
 form
 for
 first
@@ -8249,6 +8259,7 @@ ereader
 explore
 editan
 elite
+embun
 will
 with
 when
@@ -8860,6 +8871,7 @@ quotes
 qunut
 quest
 quarter
+query
 mistaken
 my
 man
@@ -9745,6 +9757,7 @@ miskin
 menumbalkan
 melihatnya
 merutinkan
+menghirup
 In
 It
 If
@@ -11457,6 +11470,7 @@ ditumbalkan
 dirinya
 dibuktikan
 diceritakn
+detection
 VERB
 Verb
 Valentine
@@ -12118,6 +12132,7 @@ jakarta
 johanes
 jumlah
 jai
+jerebu
 Konsep
 Koleksi
 KKj
@@ -12560,6 +12575,7 @@ Usulan
 Ustaz
 USA
 Uda
+Unknown
 kalimat
 karena
 kata
@@ -13023,6 +13039,8 @@ kaum
 ketat
 ketimpangan
 keterlambatan
+karhutla
+kerikil
 Note
 November
 Nur

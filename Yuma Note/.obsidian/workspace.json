@@ -13,10 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily/2026/September/04.09.26.247.md",
+                "file": "Daily/2026/December/29.12.26.363.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -28,10 +30,23 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "04.09.26.247"
+              "title": "29.12.26.363"
+            }
+          },
+          {
+            "id": "2c18609ba5ab5fde",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -228,10 +243,12 @@
       "graph:Open graph view": false
     }
   },
-  "active": "80292c87dec9657a",
+  "active": "2c18609ba5ab5fde",
   "lastOpenFiles": [
-    "Daily/2026/September/03.09.26.246.md",
     "Daily/2026/September/04.09.26.247.md",
+    "Daily/2026/December/29.12.26.363.md",
+    "Daily/2026/December",
+    "Daily/2026/September/03.09.26.246.md",
     "Daily/2026/September/02.09.26.245.md",
     "Daily/2026/September/01.09.26.244.md",
     "Daily/2026/August/21.08.26.233.md",
@@ -256,7 +273,6 @@
     "Zettelkasten/Recehan Bahasa.md",
     "Zettelkasten/How To Read A Book.md",
     "Zettelkasten/Recehan B.md",
-    "Daily/2026/August/07.08.26.219.md",
     "Daily/2026/August",
     "Daily/2026/July",
     "Daily/2026/June",
@@ -275,7 +291,6 @@
     "Daily/2026/March",
     "private/daily_completion.py~",
     "private/generated_ics/08.02.26.39.ics",
-    "private/generated_ics/07.02.26.38.ics",
     "Untitled.canvas"
   ]
 }
